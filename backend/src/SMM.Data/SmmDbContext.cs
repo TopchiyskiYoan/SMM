@@ -14,6 +14,14 @@ public class SmmDbContext : IdentityDbContext<ApplicationUser, IdentityRole<Guid
 
     public DbSet<UserProfile> UserProfiles => Set<UserProfile>();
 
+    public DbSet<Genre> Genres => Set<Genre>();
+
+    public DbSet<Instrument> Instruments => Set<Instrument>();
+
+    public DbSet<UserGenre> UserGenres => Set<UserGenre>();
+
+    public DbSet<UserInstrument> UserInstruments => Set<UserInstrument>();
+
     public DbSet<Track> Tracks => Set<Track>();
 
     public DbSet<Post> Posts => Set<Post>();

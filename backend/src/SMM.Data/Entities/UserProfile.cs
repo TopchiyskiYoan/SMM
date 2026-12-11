@@ -21,4 +21,8 @@ public class UserProfile
     public string? City { get; set; }
 
     public VerificationStatus VerificationStatus { get; set; } = VerificationStatus.Unverified;
+
+    public ICollection<UserGenre> Genres { get; set; } = new List<UserGenre>();
+
+    public ICollection<UserInstrument> Instruments { get; set; } = new List<UserInstrument>();
 }

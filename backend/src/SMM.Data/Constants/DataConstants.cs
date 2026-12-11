@@ -1,6 +1,6 @@
 namespace SMM.Data.Constants;
 
-/// <summary>Maximum lengths shared by the database schema and input validation.</summary>
+/// <summary>Limits shared by the database schema and input validation.</summary>
 public static class DataConstants
 {
     public const int UrlMaxLength = 500;
@@ -11,6 +11,18 @@ public static class DataConstants
         public const int BiographyMaxLength = 2000;
         public const int CountryMaxLength = 100;
         public const int CityMaxLength = 100;
+        public const int MaxGenres = 10;
+        public const int MaxInstruments = 10;
+    }
+
+    public static class Genre
+    {
+        public const int NameMaxLength = 50;
+    }
+
+    public static class Instrument
+    {
+        public const int NameMaxLength = 50;
     }
 
     public static class Track

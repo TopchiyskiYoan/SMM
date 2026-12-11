@@ -17,7 +17,7 @@ namespace SMM.Data.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.15")
+                .HasAnnotation("ProductVersion", "10.0.16")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -314,6 +314,129 @@ namespace SMM.Data.Migrations
                         });
                 });
 
+            modelBuilder.Entity("SMM.Data.Entities.Genre", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Name")
+                        .IsUnique();
+
+                    b.ToTable("Genres");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Alternative"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Blues"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Classical"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Country"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "Drum & Bass"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Electronic"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Name = "Folk"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Name = "Funk"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Name = "Hip-Hop"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Name = "House"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Name = "Indie"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Name = "Jazz"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Name = "Latin"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Name = "Metal"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Name = "Pop"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Name = "Punk"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Name = "R&B"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Name = "Reggae"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Name = "Rock"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Name = "Techno"
+                        });
+                });
+
             modelBuilder.Entity("SMM.Data.Entities.Group", b =>
                 {
                     b.Property<Guid>("Id")
@@ -375,6 +498,129 @@ namespace SMM.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("GroupMembers");
+                });
+
+            modelBuilder.Entity("SMM.Data.Entities.Instrument", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("nvarchar(50)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("Name")
+                        .IsUnique();
+
+                    b.ToTable("Instruments");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Name = "Acoustic Guitar"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Name = "Bass Guitar"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Name = "Cello"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Name = "Clarinet"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Name = "DJ Controller"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Name = "Drums"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Name = "Electric Guitar"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Name = "Flute"
+                        },
+                        new
+                        {
+                            Id = 9,
+                            Name = "Harmonica"
+                        },
+                        new
+                        {
+                            Id = 10,
+                            Name = "Keyboard"
+                        },
+                        new
+                        {
+                            Id = 11,
+                            Name = "Percussion"
+                        },
+                        new
+                        {
+                            Id = 12,
+                            Name = "Piano"
+                        },
+                        new
+                        {
+                            Id = 13,
+                            Name = "Saxophone"
+                        },
+                        new
+                        {
+                            Id = 14,
+                            Name = "Synthesizer"
+                        },
+                        new
+                        {
+                            Id = 15,
+                            Name = "Trombone"
+                        },
+                        new
+                        {
+                            Id = 16,
+                            Name = "Trumpet"
+                        },
+                        new
+                        {
+                            Id = 17,
+                            Name = "Turntables"
+                        },
+                        new
+                        {
+                            Id = 18,
+                            Name = "Ukulele"
+                        },
+                        new
+                        {
+                            Id = 19,
+                            Name = "Violin"
+                        },
+                        new
+                        {
+                            Id = 20,
+                            Name = "Vocals"
+                        });
                 });
 
             modelBuilder.Entity("SMM.Data.Entities.Message", b =>
@@ -482,6 +728,36 @@ namespace SMM.Data.Migrations
                     b.HasIndex("UserId");
 
                     b.ToTable("Tracks");
+                });
+
+            modelBuilder.Entity("SMM.Data.Entities.UserGenre", b =>
+                {
+                    b.Property<Guid>("UserProfileId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("GenreId")
+                        .HasColumnType("int");
+
+                    b.HasKey("UserProfileId", "GenreId");
+
+                    b.HasIndex("GenreId");
+
+                    b.ToTable("UserGenres");
+                });
+
+            modelBuilder.Entity("SMM.Data.Entities.UserInstrument", b =>
+                {
+                    b.Property<Guid>("UserProfileId")
+                        .HasColumnType("uniqueidentifier");
+
+                    b.Property<int>("InstrumentId")
+                        .HasColumnType("int");
+
+                    b.HasKey("UserProfileId", "InstrumentId");
+
+                    b.HasIndex("InstrumentId");
+
+                    b.ToTable("UserInstruments");
                 });
 
             modelBuilder.Entity("SMM.Data.Entities.UserProfile", b =>
@@ -699,6 +975,44 @@ namespace SMM.Data.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("SMM.Data.Entities.UserGenre", b =>
+                {
+                    b.HasOne("SMM.Data.Entities.Genre", "Genre")
+                        .WithMany("UserGenres")
+                        .HasForeignKey("GenreId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SMM.Data.Entities.UserProfile", "UserProfile")
+                        .WithMany("Genres")
+                        .HasForeignKey("UserProfileId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Genre");
+
+                    b.Navigation("UserProfile");
+                });
+
+            modelBuilder.Entity("SMM.Data.Entities.UserInstrument", b =>
+                {
+                    b.HasOne("SMM.Data.Entities.Instrument", "Instrument")
+                        .WithMany("UserInstruments")
+                        .HasForeignKey("InstrumentId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("SMM.Data.Entities.UserProfile", "UserProfile")
+                        .WithMany("Instruments")
+                        .HasForeignKey("UserProfileId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Instrument");
+
+                    b.Navigation("UserProfile");
+                });
+
             modelBuilder.Entity("SMM.Data.Entities.UserProfile", b =>
                 {
                     b.HasOne("SMM.Data.Entities.ApplicationUser", "User")
@@ -738,6 +1052,11 @@ namespace SMM.Data.Migrations
                     b.Navigation("Messages");
                 });
 
+            modelBuilder.Entity("SMM.Data.Entities.Genre", b =>
+                {
+                    b.Navigation("UserGenres");
+                });
+
             modelBuilder.Entity("SMM.Data.Entities.Group", b =>
                 {
                     b.Navigation("Members");
@@ -745,9 +1064,21 @@ namespace SMM.Data.Migrations
                     b.Navigation("Posts");
                 });
 
+            modelBuilder.Entity("SMM.Data.Entities.Instrument", b =>
+                {
+                    b.Navigation("UserInstruments");
+                });
+
             modelBuilder.Entity("SMM.Data.Entities.Track", b =>
                 {
                     b.Navigation("Posts");
+                });
+
+            modelBuilder.Entity("SMM.Data.Entities.UserProfile", b =>
+                {
+                    b.Navigation("Genres");
+
+                    b.Navigation("Instruments");
                 });
 #pragma warning restore 612, 618
         }
