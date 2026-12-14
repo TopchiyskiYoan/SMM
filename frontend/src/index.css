@@ -1,0 +1,138 @@
+:root {
+  --bs-primary: #6d28d9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-link-color: #6d28d9;
+  --bs-link-color-rgb: 109, 40, 217;
+  --bs-link-hover-color: #5b21b6;
+  --bs-link-hover-color-rgb: 91, 33, 182;
+  --bs-body-bg: #f7f7fb;
+}
+
+.btn-primary {
+  --bs-btn-bg: #6d28d9;
+  --bs-btn-border-color: #6d28d9;
+  --bs-btn-hover-bg: #5b21b6;
+  --bs-btn-hover-border-color: #5b21b6;
+  --bs-btn-active-bg: #4c1d95;
+  --bs-btn-active-border-color: #4c1d95;
+  --bs-btn-disabled-bg: #6d28d9;
+  --bs-btn-disabled-border-color: #6d28d9;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: #6d28d9;
+  --bs-btn-border-color: #6d28d9;
+  --bs-btn-hover-bg: #6d28d9;
+  --bs-btn-hover-border-color: #6d28d9;
+  --bs-btn-active-bg: #6d28d9;
+  --bs-btn-active-border-color: #6d28d9;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 0.25rem rgba(109, 40, 217, 0.2);
+}
+
+.form-check-input:checked {
+  background-color: #6d28d9;
+  border-color: #6d28d9;
+}
+
+.app-navbar {
+  background: linear-gradient(90deg, #1e1b4b, #3b0764) !important;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background: #6d28d9;
+  margin-right: 0.25rem;
+}
+
+.avatar {
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.avatar-initials {
+  display: inline-grid;
+  place-items: center;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-weight: 600;
+}
+
+.auth-card {
+  max-width: 440px;
+}
+
+.content-narrow {
+  max-width: 760px;
+}
+
+.hero-text,
+.status-message {
+  max-width: 560px;
+}
+
+.status-code {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #a78bfa;
+  margin-bottom: 0;
+}
+
+.action-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.action-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.track-cover {
+  width: 88px;
+  height: 88px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.track-cover-placeholder {
+  display: grid;
+  place-items: center;
+  font-size: 2rem;
+  background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+  color: #6d28d9;
+}
+
+.tag {
+  font-weight: 500;
+  border: 1px solid #e5e7eb;
+}
+
+.text-pre-line {
+  white-space: pre-line;
+}
+
+.min-w-0 {
+  min-width: 0;
+}
+
+@media (max-width: 575.98px) {
+  .track-card .card-body {
+    flex-wrap: wrap;
+  }
+
+  .track-cover {
+    width: 64px;
+    height: 64px;
+  }
+}
